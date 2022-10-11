@@ -28,6 +28,9 @@ Discord上で絵文字を追加/削除/変更をした場合はすぐに実行�
 ### [v.desc](ja_JP-desc)
 絵文字の説明を表示/設定します。
 
+### [v.config](ja_JP-config)
+Botの設定を変更します。
+
 ### [v.export](ja_JP-export)
 サーバーの絵文字を他のプログラムで読み取りやすい形式に出力します。  
 
@@ -36,3 +39,6 @@ v.exportと同じ形式のファイルを使ってサーバー内に絵文字を
 
 ### [v.forgot](ja_JP-forgot)
 絵文字の情報とログをデータベースから消去します。
+
+### [v.wiki](ja_JP-wiki)
+絵文字情報をMarkdown形式で入出力します。
